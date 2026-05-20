@@ -40,23 +40,23 @@ export function CTA() {
               </div>
             </div>
 
-            <div className="space-y-6">
-              <div className="flex items-center gap-4 rounded-2xl bg-background/10 p-6">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-                  <Mail className="h-5 w-5" />
+            <div className="space-y-4">
+              <div className="flex items-center gap-4 rounded-2xl bg-background/10 p-4 sm:p-6">
+                <div className="flex-shrink-0 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-xl bg-primary text-primary-foreground">
+                  <Mail className="h-4 w-4 sm:h-5 sm:w-5" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-sm text-background/60">E-mail</p>
-                  <p className="text-lg font-medium text-background">resende3d@gmail.com</p>
+                  <p className="text-sm sm:text-lg font-medium text-background truncate">resende3d@gmail.com</p>
                 </div>
               </div>
-              <div className="flex items-center gap-4 rounded-2xl bg-background/10 p-6">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-                  <Phone className="h-5 w-5" />
+              <div className="flex items-center gap-4 rounded-2xl bg-background/10 p-4 sm:p-6">
+                <div className="flex-shrink-0 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-xl bg-primary text-primary-foreground">
+                  <Phone className="h-4 w-4 sm:h-5 sm:w-5" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-sm text-background/60">Telefone</p>
-                  <p className="text-lg font-medium text-background">(19) 98158-7873</p>
+                  <p className="text-sm sm:text-lg font-medium text-background">(19) 98158-7873</p>
                 </div>
               </div>
             </div>
