@@ -1,7 +1,14 @@
+"use client"
+
 import { Button } from "@/components/ui/button"
 import { ArrowRight, Play } from "lucide-react"
+import { useEffect } from "react"
 
 export function Hero() {
+  useEffect(() => {
+    import("@google/model-viewer")
+  }, [])
+
   return (
     <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
       <div className="absolute inset-0 -z-10">
@@ -61,36 +68,20 @@ export function Hero() {
           </div>
 
           <div className="relative">
-            <div className="relative aspect-square rounded-3xl bg-gradient-to-br from-muted to-muted/50 p-8 lg:p-12">
-              <div className="absolute inset-0 rounded-3xl border border-border" />
-              <div className="relative h-full w-full flex items-center justify-center">
-                <div className="space-y-4 text-center">
-                  <div className="mx-auto w-32 h-32 rounded-2xl bg-primary/20 flex items-center justify-center">
-                    <svg
-                      className="w-16 h-16 text-primary"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      strokeWidth={1.5}
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"
-                      />
-                    </svg>
-                  </div>
-                  <p className="text-sm font-medium text-muted-foreground">
-                    Modelagem 3D Avançada
-                  </p>
-                </div>
-              </div>
-              <div className="absolute -bottom-4 -right-4 w-24 h-24 rounded-2xl bg-card border border-border shadow-lg flex items-center justify-center">
-                <div className="text-center">
-                  <p className="text-2xl font-bold text-primary">3D</p>
-                  <p className="text-xs text-muted-foreground">Print</p>
-                </div>
-              </div>
+            <div className="relative aspect-square rounded-3xl overflow-hidden border border-border shadow-xl">
+              {/* @ts-ignore */}
+              <model-viewer
+                src="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+                alt="Modelo 3D"
+                auto-rotate
+                camera-controls
+                shadow-intensity="1"
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  backgroundColor: "transparent",
+                }}
+              />
             </div>
           </div>
         </div>
