@@ -10,6 +10,7 @@ const navigation = [
   { name: "Soluções", href: "#solucoes" },
   { name: "Como Funciona", href: "#como-funciona" },
   { name: "Projetos", href: "#projetos" },
+  { name: "Galeria 3D", href: "#galeria" },
   { name: "Sobre", href: "#sobre" },
 ]
 
